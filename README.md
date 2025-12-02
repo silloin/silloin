@@ -43,14 +43,13 @@ Full Stack Developer | AI/ML Enthusiast | Problem Solver
 🔹 **Blackbox Messenger – Live Demo**  
 📍 Full stack messenger with scheduled messages & virtual server backup  
 🔗 Live: https://blackbox-messenger.onrender.com  
-🔗 GitHub: https://github.com/silloin/blackbox-messenger  
+🔗 GitHub: https://github.com/silloin/blackbox-messenger 
 
 ---
 
 ### 📫 Connect with Me
 - **Email:** govind93005@gmail.com  
 - **LinkedIn:** https://www.linkedin.com/in/govind-kumar-246954273/  
-- **GitHub:** https://github.com/silloin  
 - **Location:** New Delhi, India  
 
 ---
